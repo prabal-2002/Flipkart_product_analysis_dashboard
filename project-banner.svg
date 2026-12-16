@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">Flipkart Product Analytics</title>
+  <desc id="desc">A professional analytics project banner featuring a product analytics dashboard with charts and KPI cards.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071b3a"/>
+      <stop offset="55%" stop-color="#102f5c"/>
+      <stop offset="100%" stop-color="#176b87"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#36d1dc"/>
+      <stop offset="100%" stop-color="#5b8cff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#020817" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="520" rx="28" fill="url(#bg)"/>
+  <circle cx="1450" cy="50" r="230" fill="#43c6d8" opacity=".08"/>
+  <circle cx="1340" cy="500" r="300" fill="#6c8cff" opacity=".09"/>
+  <path d="M0 420 C300 330 480 550 790 430 S1290 300 1600 400" fill="none" stroke="#8be9f0" stroke-opacity=".13" stroke-width="2"/>
+  <g transform="translate(92 108)">
+    <rect x="0" y="0" width="72" height="6" rx="3" fill="url(#accent)"/>
+    <text x="0" y="72" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="800">FLIPKART</text>
+    <text x="0" y="132" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="700">PRODUCT ANALYTICS</text>
+    <text x="2" y="184" fill="#c8d9ee" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23">E-commerce data • Business insights • Interactive dashboards</text>
+    <g transform="translate(0 235)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600">
+      <rect width="112" height="38" rx="19" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".22"/>
+      <text x="56" y="25" fill="#ffffff" text-anchor="middle">PYTHON</text>
+      <rect x="126" width="88" height="38" rx="19" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".22"/>
+      <text x="170" y="25" fill="#ffffff" text-anchor="middle">SQL</text>
+      <rect x="228" width="120" height="38" rx="19" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".22"/>
+      <text x="288" y="25" fill="#ffffff" text-anchor="middle">POWER BI</text>
+      <rect x="362" width="112" height="38" rx="19" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".22"/>
+      <text x="418" y="25" fill="#ffffff" text-anchor="middle">PANDAS</text>
+    </g>
+  </g>
+  <g transform="translate(900 72)" filter="url(#shadow)">
+    <rect x="0" y="0" width="600" height="372" rx="20" fill="#f8fbff"/>
+    <rect x="0" y="0" width="600" height="48" rx="20" fill="#eaf1fa"/>
+    <path d="M0 28 Q0 48 20 48 H580 Q600 48 600 28" fill="#eaf1fa"/>
+    <circle cx="27" cy="24" r="6" fill="#f06b70"/>
+    <circle cx="49" cy="24" r="6" fill="#f5c451"/>
+    <circle cx="71" cy="24" r="6" fill="#50c78a"/>
+    <text x="100" y="30" fill="#29405f" font-family="Arial,sans-serif" font-size="15" font-weight="700">PRODUCT PERFORMANCE DASHBOARD</text>
+    <g transform="translate(26 70)">
+      <g>
+        <rect width="124" height="68" rx="10" fill="#edf4ff"/>
+        <text x="14" y="24" fill="#60748f" font-family="Arial,sans-serif" font-size="11">PRODUCTS</text>
+        <text x="14" y="51" fill="#17365f" font-family="Arial,sans-serif" font-size="23" font-weight="700">20K+</text>
+      </g>
+      <g transform="translate(137 0)">
+        <rect width="124" height="68" rx="10" fill="#e9f8f5"/>
+        <text x="14" y="24" fill="#60748f" font-family="Arial,sans-serif" font-size="11">CATEGORIES</text>
+        <text x="14" y="51" fill="#167a70" font-family="Arial,sans-serif" font-size="23" font-weight="700">Explore</text>
+      </g>
+      <g transform="translate(274 0)">
+        <rect width="124" height="68" rx="10" fill="#fff4e8"/>
+        <text x="14" y="24" fill="#8b795f" font-family="Arial,sans-serif" font-size="11">PRICING</text>
+        <text x="14" y="51" fill="#b56b22" font-family="Arial,sans-serif" font-size="23" font-weight="700">Analyze</text>
+      </g>
+      <g transform="translate(411 0)">
+        <rect width="124" height="68" rx="10" fill="#f1edff"/>
+        <text x="14" y="24" fill="#756a9a" font-family="Arial,sans-serif" font-size="11">RATINGS</text>
+        <text x="14" y="51" fill="#6952aa" font-family="Arial,sans-serif" font-size="23" font-weight="700">Review</text>
+      </g>
+    </g>
+    <g transform="translate(26 164)">
+      <rect width="330" height="180" rx="12" fill="#ffffff" stroke="#e1e9f2"/>
+      <text x="18" y="27" fill="#344b68" font-family="Arial,sans-serif" font-size="13" font-weight="700">Category &amp; product trends</text>
+      <path d="M22 145 H305 M22 108 H305 M22 71 H305" stroke="#e8eef5" stroke-width="1"/>
+      <rect x="44" y="95" width="30" height="50" rx="4" fill="#5b8cff"/>
+      <rect x="94" y="70" width="30" height="75" rx="4" fill="#36b9c6"/>
+      <rect x="144" y="83" width="30" height="62" rx="4" fill="#5b8cff"/>
+      <rect x="194" y="48" width="30" height="97" rx="4" fill="#36b9c6"/>
+      <rect x="244" y="62" width="30" height="83" rx="4" fill="#5b8cff"/>
+      <g fill="#7a8da5" font-family="Arial,sans-serif" font-size="9" text-anchor="middle">
+        <text x="59" y="162">A</text><text x="109" y="162">B</text><text x="159" y="162">C</text><text x="209" y="162">D</text><text x="259" y="162">E</text>
+      </g>
+    </g>
+    <g transform="translate(374 164)">
+      <rect width="174" height="180" rx="12" fill="#ffffff" stroke="#e1e9f2"/>
+      <text x="16" y="27" fill="#344b68" font-family="Arial,sans-serif" font-size="13" font-weight="700">Insights</text>
+      <circle cx="87" cy="99" r="48" fill="none" stroke="#e9eef6" stroke-width="17"/>
+      <circle cx="87" cy="99" r="48" fill="none" stroke="#36b9c6" stroke-width="17" stroke-dasharray="170 302" transform="rotate(-90 87 99)"/>
+      <circle cx="87" cy="99" r="48" fill="none" stroke="#5b8cff" stroke-width="17" stroke-dasharray="78 302" stroke-dashoffset="-178" transform="rotate(-90 87 99)"/>
+      <text x="87" y="104" fill="#243c5b" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">EDA</text>
+      <rect x="24" y="160" width="9" height="9" rx="2" fill="#36b9c6"/><text x="39" y="168" fill="#71839a" font-family="Arial,sans-serif" font-size="9">Patterns</text>
+      <rect x="94" y="160" width="9" height="9" rx="2" fill="#5b8cff"/><text x="109" y="168" fill="#71839a" font-family="Arial,sans-serif" font-size="9">Trends</text>
+    </g>
+  </g>
+  <text x="94" y="474" fill="#a9c5df" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16">DATA ANALYTICS PORTFOLIO PROJECT</text>
+  <text x="1505" y="474" fill="#a9c5df" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" text-anchor="end">BY NIKHIL</text>
+</svg>
