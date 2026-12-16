@@ -42,7 +42,7 @@ st.markdown(
     [data-testid="stHeader"] {{ background: rgba(8,15,29,.72); backdrop-filter: blur(16px); }}
     [data-testid="stSidebar"] {{ background: linear-gradient(180deg,#101B2D 0%,#0B1424 100%); border-right: 1px solid rgba(148,163,184,.13); }}
     [data-testid="stSidebar"] > div:first-child {{ padding-top: 1.1rem; }}
-    .block-container {{ max-width: 1540px; padding-top: 1.35rem; padding-bottom: 3rem; }}
+    .block-container {{ max-width: 1540px; padding-top: 2.95rem; padding-bottom: 3rem; }}
     h1,h2,h3,h4 {{ color:#F8FAFC !important; letter-spacing:-.035em; font-family:'Manrope',sans-serif; }}
     p,label,.stCaption {{ color:#9AAAC0; }}
     [data-testid="stMetric"] {{
