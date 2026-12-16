@@ -20,11 +20,11 @@ The objective is to transform raw product data into meaningful analysis and comm
 
 | Overview | Products |
 |---|---|
-| ![Power BI Overview](screenshots/overview.png) | ![Product Analysis](screenshots/products.png) |
+| ![Power BI Overview]
 
 | Category Analysis | Seller Analysis |
 |---|---|
-| ![Category Analysis](screenshots/category.png) | ![Seller Analysis](screenshots/seller.png) |
+
 
 ### Streamlit Application
 
