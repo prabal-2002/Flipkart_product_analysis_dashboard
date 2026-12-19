@@ -66,8 +66,8 @@ Currently in progress. SQL analysis, database design, Power BI assets, and Strea
 
 ## Author
 
-**Nikhil Suryavanshi**
+** Prabal Pratap Singh **
 
-- GitHub: [Nikhil19904](https://github.com/Nikhil19904)
-- LinkedIn: Add your LinkedIn profile URL
-- Email: nikhilchohan2004@gmail.com
+- GitHub: https://github.com/prabal-2002
+- LinkedIn: 
+- Email: prabalp412@gmail.com
