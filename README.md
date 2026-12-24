@@ -22,8 +22,10 @@ The objective is to transform raw product data into meaningful analysis and comm
 |---|---|
 | ![Power BI Overview]
 
-| Category Analysis | Seller Analysis |
-|---|---|
+<p align="center">
+  <img src="screenshots/latest-dashboard-preview.webp" width="100%" alt="Flipkart Product Analytics Dashboard">
+</p>
+
 
 
 ### Streamlit Application
